@@ -39,8 +39,8 @@ window.dash=(function(){
 .md-page .range{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px;font-size:13px;color:#24272C}.md-page .range input{border:1px solid #D9DAE4;border-radius:6px;padding:5px 8px;font-size:13px;font-family:inherit;color:#24272C;background:#fff}.md-page .note{font-size:12px;color:#919DA6;margin-top:6px}
 </style>
 <div class='md-page'>
-<h1>Amazon Ads Dashboard, Aug to 28 Nov 2026</h1>
-<div class='sub'>Built from Amazon Ads performance exports and Seller Central order reports. Ads export covers 29 Aug to 28 Nov. Seller Central order reports cover 13 Aug to 28 Nov.</div>
+<h1>Amazon Ads Dashboard, Aug to 29 Nov 2026</h1>
+<div class='sub'>Built from Amazon Ads performance exports and Seller Central order reports. Ads export covers 29 Aug to 29 Nov. Seller Central order reports cover 13 Aug to 29 Nov.</div>
 <div class='range' id='amz-range'><label>From <input type='date' id='amz-from'></label><label>To <input type='date' id='amz-to'></label><span id='amz-presets' class='bar' style='margin:0'></span></div>
 <div class='bar' id='amz-months'></div>
 <div class='bar' id='amz-products'></div>
@@ -79,7 +79,7 @@ window.dash=(function(){
 <script>
 (function(){
 var S={month:'all',product:'all',tab:'overview',from:'',to:''};window.amzRange=S;
-var MONTHS=[['all','All months'],['2026-08','Aug'],['2026-09','Sep'],['2026-10','Oct'],['2026-11','Nov (to 28th)']];
+var MONTHS=[['all','All months'],['2026-08','Aug'],['2026-09','Sep'],['2026-10','Oct'],['2026-11','Nov (to 29th)']];
 var TABS=[['overview','Overview'],['day','Day-wise'],['kw','Keywords'],['po','Paid vs organic']];
 function num(v){var n=parseFloat(v);return isNaN(n)?0:n;}
 function inr(n){return '₹'+Math.round(n).toLocaleString('en-IN');}
@@ -7883,7 +7883,7 @@ dash.onData(poRender);
 2026-11-16,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,(Other),0.0,0.0,113,0,0,0
 2026-11-16,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,"spunge omega 3 fish oil with added astaxanthin | 30 softgels | high strength epa & dha | supports heart, brain, eye & joint health | daily dietary supplement",323.22,875.24,1,1,1,1
 2026-11-16,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | Category Targeting | HO,(Other),0.0,0.0,219,0,0,0
-2026-11-16,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,(Other),0.0,0.0,766,0,0,0
+2026-11-16,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,(Other),0.0,0.0,765,0,0,0
 2026-11-16,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,2000 mg fish oil omega 3,134.52,0.0,2,1,0,0
 2026-11-16,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,5x strength omega 3 fish oil,184.98,0.0,1,1,0,0
 2026-11-16,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,8x omega 3 fish oil,186.38,0.0,1,1,0,0
@@ -7931,7 +7931,7 @@ dash.onData(poRender);
 2026-11-16,2026-11,Sponsored Products,SP | Fish Oil X Alga Oil | Own PT | HO,(Other),0.0,0.0,196,0,0,0
 2026-11-16,2026-11,Sponsored Products,SP | Fish Oil X Alga Oil | Own PT | HO,B0HC6BWFSQ,147.47,0.0,19,1,0,0
 2026-11-16,2026-11,Sponsored Products,SP | Glutathione X Creatine | Own PT | HO,(Other),0.0,0.0,10,0,0,0
-2026-11-16,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,(Other),0.0,0.0,14271,0,0,0
+2026-11-16,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,(Other),0.0,0.0,14270,0,0,0
 2026-11-16,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,3.5mm jack to type c,53.76,0.0,124,1,0,0
 2026-11-16,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,amway products,57.11,0.0,6,1,0,0
 2026-11-16,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,c clamp,44.68,0.0,55,1,0,0
@@ -8596,7 +8596,7 @@ dash.onData(poRender);
 2026-11-20,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,vk sarvottam lapeta pipe 3 inch,30.79,0.0,1,1,0,0
 2026-11-20,2026-11,Sponsored Products,SP | Fish Oil X Alga Oil | Own PT | HO,(Other),0.0,0.0,199,0,0,0
 2026-11-20,2026-11,Sponsored Products,SP | Glutathione X Creatine | Own PT | HO,(Other),0.0,0.0,33,0,0,0
-2026-11-20,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,(Other),0.0,0.0,3362,0,0,0
+2026-11-20,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,(Other),0.0,0.0,3361,0,0,0
 2026-11-20,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,evion 400 vitamin e,57.21,0.0,189,1,0,0
 2026-11-20,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,glutathione powder,104.34,0.0,7,1,0,0
 2026-11-20,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,maternity belt after delivery c section,52.01,0.0,28,1,0,0
@@ -8759,7 +8759,7 @@ dash.onData(poRender);
 2026-11-21,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,fish oil omega 3 triple strength,95.62,0.0,2,1,0,0
 2026-11-21,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,omega 3fish oil 450epa 300dha,60.28,0.0,1,1,0,0
 2026-11-21,2026-11,Sponsored Products,SP | Veg Omega Algal Oil | GKT | Phrase | HO,(Other),0.0,0.0,19,0,0,0
-2026-11-22,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,(Other),0.0,0.0,4535,0,0,0
+2026-11-22,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,(Other),0.0,0.0,4534,0,0,0
 2026-11-22,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,5000 rupees tablet,77.94,0.0,3,1,0,0
 2026-11-22,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,bliss wellness omega 3,148.31,0.0,11,1,0,0
 2026-11-22,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,cod liver oil capsules,59.62,0.0,3,1,0,0
@@ -8827,7 +8827,7 @@ dash.onData(poRender);
 2026-11-22,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3,399.66,0.0,96,1,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3 fish oil capsules,300.71,0.0,332,1,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,(Other),0.0,0.0,51,0,0,0
-2026-11-22,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | Category Targeting | HO,(Other),0.0,0.0,158,0,0,0
+2026-11-22,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | Category Targeting | HO,(Other),0.0,0.0,157,0,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,(Other),0.0,0.0,347,0,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,4x strength omega 3 fish oil,38.94,0.0,12,1,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil omega 3 epa 400 dha 350,135.1,0.0,1,1,0,0
@@ -8845,7 +8845,7 @@ dash.onData(poRender);
 2026-11-22,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,redtape flow plus 3,29.62,0.0,2,1,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Fish Oil X Alga Oil | Own PT | HO,(Other),0.0,0.0,49,0,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Glutathione X Creatine | Own PT | HO,(Other),0.0,0.0,16,0,0,0
-2026-11-22,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,(Other),0.0,0.0,5600,0,0,0
+2026-11-22,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,(Other),0.0,0.0,5597,0,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,anti dust plug type c,35.1,0.0,93,1,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,apple wired earphone type c,48.1,0.0,4,1,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,lightning to type c converter,105.4,0.0,423,2,0,0
@@ -8862,7 +8862,7 @@ dash.onData(poRender);
 2026-11-22,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,spunge omega 3 fish oil,18.32,0.0,20,1,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | Comp PT | HO,(Other),0.0,0.0,329,0,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Exact | HO,(Other),0.0,0.0,95,0,0,0
-2026-11-22,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,(Other),0.0,0.0,215,0,0,0
+2026-11-22,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,(Other),0.0,0.0,214,0,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,vegan omega 3 low dose for kids,66.21,0.0,1,1,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Veg Omega Algal Oil | GKT | Phrase | HO,(Other),0.0,0.0,3,0,0,0
 2026-11-22,2026-11,Sponsored Products,SP | Veg Omega Algal Oil | GKT | Phrase | HO,veg omega 3,46.81,0.0,4,1,0,0
@@ -8985,7 +8985,7 @@ dash.onData(poRender);
 2026-11-24,2026-11,Sponsored Display,SD | Creatine X Glutathione | Own PT | HO,(none),0.0,0.0,11,0,0,0
 2026-11-24,2026-11,Sponsored Display,SD | Creatine | Comp PT | HO,(none),0.0,0.0,1031,0,0,0
 2026-11-24,2026-11,Sponsored Display,SD | Creatine | Views.Rmkt | HO,(none),67.1,0.0,1558,2,0,0
-2026-11-24,2026-11,Sponsored Display,SD | Fish Oil Mix | Views.Rmkt | HO,(none),250.45,341.9,5906,7,1,1
+2026-11-24,2026-11,Sponsored Display,SD | Fish Oil Mix | Views.Rmkt | HO,(none),250.45,0.0,5906,7,0,0
 2026-11-24,2026-11,Sponsored Display,SD | Fish Oil X Algal Oil | Own PT | HO,(none),0.0,0.0,29,0,0,0
 2026-11-24,2026-11,Sponsored Display,SD | Glutathione X Creatine | Own PT | HO,(none),0.0,0.0,12,0,0,0
 2026-11-24,2026-11,Sponsored Display,SD | Glutathione | Views.Rmkt | HO,(none),9.49,0.0,1012,1,0,0
@@ -9152,7 +9152,7 @@ dash.onData(poRender);
 2026-11-25,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,B0HC6GQJ33,73.57,0.0,27,1,0,0
 2026-11-25,2026-11,Sponsored Products,SP | Algal Oil | BKT | Exact | HO,(Other),0.0,0.0,4,0,0,0
 2026-11-25,2026-11,Sponsored Products,SP | Creatine X Glutathione | Own PT | HO,(Other),0.0,0.0,39,0,0,0
-2026-11-25,2026-11,Sponsored Products,SP | Creatine | Auto | HO,(Other),0.0,0.0,2162,0,0,0
+2026-11-25,2026-11,Sponsored Products,SP | Creatine | Auto | HO,(Other),0.0,0.0,2161,0,0,0
 2026-11-25,2026-11,Sponsored Products,SP | Creatine | BKT | Exact | HO,(Other),0.0,0.0,8,0,0,0
 2026-11-25,2026-11,Sponsored Products,SP | Creatine | Comp PT | HO,(Other),0.0,0.0,1828,0,0,0
 2026-11-25,2026-11,Sponsored Products,SP | Creatine | Comp PT | HO,B0F13W8L52,123.56,0.0,314,2,0,0
@@ -9274,7 +9274,7 @@ dash.onData(poRender);
 2026-11-26,2026-11,Sponsored Display,SD | Creatine X Glutathione | Own PT | HO,(none),0.0,0.0,25,0,0,0
 2026-11-26,2026-11,Sponsored Display,SD | Creatine | Comp PT | HO,(none),78.1,0.0,589,1,0,0
 2026-11-26,2026-11,Sponsored Display,SD | Creatine | Views.Rmkt | HO,(none),27.09,0.0,1274,2,0,0
-2026-11-26,2026-11,Sponsored Display,SD | Fish Oil Mix | Views.Rmkt | HO,(none),52.82,0.0,5321,4,0,0
+2026-11-26,2026-11,Sponsored Display,SD | Fish Oil Mix | Views.Rmkt | HO,(none),52.82,0.0,5319,4,0,0
 2026-11-26,2026-11,Sponsored Display,SD | Fish Oil X Algal Oil | Own PT | HO,(none),0.0,0.0,10,0,0,0
 2026-11-26,2026-11,Sponsored Display,SD | Glutathione X Creatine | Own PT | HO,(none),0.0,0.0,38,0,0,0
 2026-11-26,2026-11,Sponsored Display,SD | Glutathione | Views.Rmkt | HO,(none),239.22,0.0,954,5,0,0
@@ -9286,7 +9286,7 @@ dash.onData(poRender);
 2026-11-26,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,B0HC3TDWLK,59.05,0.0,43,1,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Algal Oil | BKT | Exact | HO,(Other),0.0,0.0,1,0,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Creatine X Glutathione | Own PT | HO,(Other),0.0,0.0,40,0,0,0
-2026-11-26,2026-11,Sponsored Products,SP | Creatine | Auto | HO,(Other),0.0,0.0,949,0,0,0
+2026-11-26,2026-11,Sponsored Products,SP | Creatine | Auto | HO,(Other),0.0,0.0,948,0,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Creatine | Auto | HO,alien blood creatine,32.76,0.0,1,1,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Creatine | Auto | HO,join amazon prime,303.23,0.0,1400,3,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Creatine | BKT | Exact | HO,(Other),0.0,0.0,5,0,0,0
@@ -9317,7 +9317,6 @@ dash.onData(poRender);
 2026-11-26,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | Category Targeting | HO,B0HC6GQJ33,58.22,0.0,7,1,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,(Other),0.0,0.0,519,0,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,best omega 3 fish oil capsules,180.66,0.0,2,1,0,0
-2026-11-26,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil ep ki matra kam ho dsa ki matra jyada ho,95.96,0.0,1,1,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil for body massage,134.74,0.0,1,1,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil free from minerals,140.88,0.0,1,1,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil omega 3 omega fatty acid,166.66,0.0,1,1,0,0
@@ -9350,12 +9349,12 @@ dash.onData(poRender);
 2026-11-26,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | Comp PT | HO,(Other),0.0,0.0,360,0,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Exact | HO,(Other),0.0,0.0,148,0,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Exact | HO,omega 3 fish oil,78.11,0.0,4,1,0,0
-2026-11-26,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,(Other),0.0,0.0,265,0,0,0
+2026-11-26,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,(Other),0.0,0.0,264,0,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,fish oil omega 3 gummies,96.73,0.0,3,1,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,omega and fish oil supplement,188.41,0.0,1,1,0,0
 2026-11-26,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,sponge omega 3,66.98,341.9,3,1,1,1
 2026-11-26,2026-11,Sponsored Products,SP | Veg Omega Algal Oil | GKT | Phrase | HO,(Other),0.0,0.0,9,0,0,0
-2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,(Other),0.0,0.0,6831,0,0,0
+2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,(Other),0.0,0.0,6818,0,0,0
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,albae energize-focus,9.49,0.0,2,1,0,0
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,amo,40.18,0.0,2,1,0,0
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,black friday sale 2026 tablet,67.59,0.0,3,1,0,0
@@ -9367,30 +9366,30 @@ dash.onData(poRender);
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,notty forty tablet,98.85,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,rediclinic fish oil capsules triple strength 2500mg omega 3,99.55,0.0,9,1,0,0
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,sabse sasta tablet,96.85,0.0,1,1,0,0
-2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,softgel,53.31,0.0,2,1,0,0
+2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,softgel,53.31,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,softgel capsules,87.14,0.0,6,1,0,0
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,spunge fish oil,11.62,532.38,2,1,1,1
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,tablet black friday offer,71.22,0.0,2,1,0,0
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,tata 1mg omega 3,95.55,0.0,2,1,0,0
 2026-11-27,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,wolflinemoto,63.01,0.0,2,1,0,0
-2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | BKT | Exact | HO,(Other),0.0,0.0,98,0,0,0
-2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,(Other),0.0,0.0,6312,0,0,0
+2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | BKT | Exact | HO,(Other),0.0,0.0,97,0,0,0
+2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,(Other),0.0,0.0,6301,0,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,bigmuscle creatine,48.63,0.0,9,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,bull pharm creatine 600,113.41,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creapure creatine monohydrate,236.05,0.0,9,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creasure creatine 250g,61.31,0.0,2,1,0,0
-2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine,36.8,0.0,441,1,0,0
+2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine,36.8,0.0,438,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine 200 mesh,97.56,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine 5 star rating,98.45,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine for men,118.97,0.0,2,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine gnc powder,184.78,0.0,1,1,0,0
-2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine monohydrate 100g,48.15,0.0,765,1,0,0
+2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine monohydrate 100g,48.15,0.0,764,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine powder muscleblaze,52.31,0.0,52,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,mb creatine with shaker,52.25,0.0,13,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,spider creatine shaker,165.42,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,superyou creatine,29.12,0.0,51,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,vegan creatine monohydrate tablets,94.9,0.0,1,1,0,0
-2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,wellcore creatine flavoured,57.09,0.0,773,1,0,0
+2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,wellcore creatine flavoured,57.09,0.0,772,1,0,0
 2026-11-27,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,whirlpool creatine,100.55,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Brands,TSL x Spunge | SB-GBIS | 29th Aug | T1,(Other),17.52,0.0,174,0,0,0
 2026-11-27,2026-11,Sponsored Display,SD | Algal Oil X Fish Oil | Own PT | HO,(none),0.0,0.0,56,0,0,0
@@ -9402,30 +9401,30 @@ dash.onData(poRender);
 2026-11-27,2026-11,Sponsored Display,SD | Glutathione X Creatine | Own PT | HO,(none),0.0,0.0,105,0,0,0
 2026-11-27,2026-11,Sponsored Display,SD | Glutathione | Views.Rmkt | HO,(none),19.8,0.0,896,1,0,0
 2026-11-27,2026-11,Sponsored Display,TSL X Spunge | Display | 29 Aug'26 | T1,(none),0.0,0.0,0,0,0,0
-2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,(Other),0.0,0.0,4704,0,0,0
+2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,(Other),0.0,0.0,4689,0,0,0
 2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0024LWRIQ,70.14,0.0,2,1,0,0
 2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B07S184VRN,68.2,0.0,11,1,0,0
 2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0843NWTXB,70.96,0.0,6,1,0,0
 2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B09WF1J8T4,131.88,0.0,41,2,0,0
-2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0F4CQY355,70.77,0.0,1527,1,0,0
+2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0F4CQY355,70.77,0.0,1523,1,0,0
 2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0G1TKSYH5,215.81,0.0,56,3,0,0
 2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0G2Y6VXT2,71.05,0.0,16,1,0,0
 2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0GFFCTS42,68.18,0.0,14,1,0,0
 2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0HC3TDWLK,36.62,1293.34,3,1,2,2
-2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,omega 3,67.37,0.0,49,1,0,0
+2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,omega 3,67.37,0.0,48,1,0,0
 2026-11-27,2026-11,Sponsored Products,Growz | SP - fish oil - CT,omega 3 supplement,47.37,0.0,60,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,(Other),0.0,0.0,359,0,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,B0HC3TDWLK,148.12,0.0,52,1,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,(Other),0.0,0.0,355,0,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,B0HC3TDWLK,148.12,0.0,49,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Algal Oil | BKT | Exact | HO,(Other),0.0,0.0,1,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Algal Oil | BKT | Exact | HO,spunge,5.72,0.0,4,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Creatine X Glutathione | Own PT | HO,(Other),0.0,0.0,34,0,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Creatine | Auto | HO,(Other),0.0,0.0,898,0,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Creatine | Auto | HO,join amazon prime,54.28,0.0,1055,1,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Creatine | Auto | HO,(Other),0.0,0.0,895,0,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Creatine | Auto | HO,join amazon prime,54.28,0.0,1050,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Creatine | BKT | Exact | HO,spunge,21.6,646.66,8,1,1,1
 2026-11-27,2026-11,Sponsored Products,SP | Creatine | BKT | Exact | HO,spunge creatine,2.93,0.0,1,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Creatine | Comp PT | HO,(Other),0.0,0.0,281,0,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Creatine | Comp PT | HO,(Other),0.0,0.0,279,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Creatine | Comp PT | HO,B0F13W8L52,67.41,0.0,220,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Creatine | GKT | Exact | HO,(Other),0.0,0.0,50,0,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Creatine | GKT | Exact | HO,(Other),0.0,0.0,49,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Creatine | GKT | Exact | HO,creatine powder,342.17,0.0,30,3,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,(Other),0.0,0.0,810,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,5g creatine monohydrate per scoop,157.0,0.0,2,1,0,0
@@ -9437,14 +9436,14 @@ dash.onData(poRender);
 2026-11-27,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,imported creatine monohydrate,140.85,0.0,2,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,nutrabox creatine,120.44,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,vegetable creatine and protein,103.77,0.0,1,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,(Other),0.0,0.0,160,0,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3,467.77,0.0,275,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3 fish oil capsules,355.31,646.66,527,2,1,1
+2026-11-27,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,(Other),0.0,0.0,151,0,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3,467.77,0.0,268,1,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3 fish oil capsules,355.31,646.66,475,2,1,1
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,(Other),0.0,0.0,157,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,spunge omega 3,74.98,0.0,16,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | Category Targeting | HO,(Other),0.0,0.0,214,0,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | Category Targeting | HO,(Other),0.0,0.0,210,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | Category Targeting | HO,B0F4DHLH97,57.35,0.0,14,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,(Other),0.0,0.0,633,0,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,(Other),0.0,0.0,622,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,ace blend omega 3 fish oil capsules,31.76,0.0,2,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,best dha epa product,152.65,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,cooking fish oil,153.6,0.0,3,1,0,0
@@ -9459,12 +9458,12 @@ dash.onData(poRender);
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega 3 supplement triglycerides form 90 capsules,194.55,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega 3epa dha supplement,160.68,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega tablet for men,116.94,0.0,1,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,(Other),0.0,0.0,4760,0,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,(Other),0.0,0.0,4651,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,3 in 1 strip light for false ceiling,35.84,0.0,2,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,B0DH4SBZSK,47.64,0.0,3,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,B0GM7MTJJZ,48.43,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,fish oil omega 3,53.63,0.0,487,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,octapad,48.42,0.0,196,1,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,octapad,48.42,0.0,183,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,omega 3 fish oil sponge high strength,32.88,0.0,1,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,samsung galaxy buds 3 pro,34.74,0.0,3,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,softgel capsules,52.18,0.0,1,1,0,0
@@ -9481,8 +9480,8 @@ dash.onData(poRender);
 2026-11-27,2026-11,Sponsored Products,SP | Glutathione | GKT | Phrase | HO,(Other),0.0,0.0,25,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil Astaxanthin | GKT | Exact | HO,(Other),0.0,0.0,27,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil Astaxanthin | GKT | Exact | HO,astaxanthin,100.03,0.0,38,2,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil Astaxanthin | GKT | Exact | HO,fish oil capsule,184.74,0.0,24,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,(Other),0.0,0.0,447,0,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil Astaxanthin | GKT | Exact | HO,fish oil capsule,184.74,0.0,23,1,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,(Other),0.0,0.0,440,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,spunge omega 3,58.24,0.0,7,2,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | Comp PT | HO,(Other),0.0,0.0,155,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | Comp PT | HO,B07SGWR6N3,525.03,0.0,91,2,0,0
@@ -9491,32 +9490,34 @@ dash.onData(poRender);
 2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Exact | HO,omega 3 fish oil liquid,69.66,0.0,2,1,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,(Other),0.0,0.0,311,0,0,0
 2026-11-27,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,b dwai omega fish oil,137.88,0.0,2,1,0,0
-2026-11-27,2026-11,Sponsored Products,SP | Veg Omega Algal Oil | GKT | Phrase | HO,(Other),0.0,0.0,8,0,0,0
-2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,(Other),0.0,0.0,6777,0,0,0
+2026-11-27,2026-11,Sponsored Products,SP | Veg Omega Algal Oil | GKT | Phrase | HO,(Other),0.0,0.0,7,0,0,0
+2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,(Other),0.0,0.0,7277,0,0,0
 2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,alive jellyfish for aquarium,29.73,0.0,1,1,0,0
+2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,amazonbasics tablet,43.63,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,amyriddles tablet,53.45,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,anavar tablets 50mg,106.68,0.0,12,1,0,0
 2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,dadala film tablet,30.51,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,fish food tetra bites,98.8,0.0,1,1,0,0
-2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,mk 677 tablets,98.02,0.0,12,1,0,0
-2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,omega 3 fish oil capsules,35.28,0.0,175,1,0,0
+2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,guppy fish medicine,95.34,0.0,1,1,0,0
+2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,mk 677 tablets,98.02,0.0,13,1,0,0
+2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,omega 3 fish oil capsules,35.28,0.0,168,1,0,0
 2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,tablet under 2000,98.05,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,vigour tablets,45.11,0.0,3,1,0,0
 2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,zenegra 500mg tablet,25.26,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,zerofat 120mg tablet,106.88,0.0,2,1,0,0
-2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | BKT | Exact | HO,(Other),0.0,0.0,93,0,0,0
-2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | BKT | Exact | HO,amazondotin,173.1,0.0,15,1,0,0
-2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,(Other),0.0,0.0,6678,0,0,0
-2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,beast life creatine,33.1,0.0,130,1,0,0
+2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | BKT | Exact | HO,(Other),0.0,0.0,223,0,0,0
+2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | BKT | Exact | HO,amazondotin,173.1,0.0,16,1,0,0
+2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,(Other),0.0,0.0,6610,0,0,0
+2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,beast life creatine,33.1,0.0,128,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,blackbeast creatine alien blood,45.75,0.0,7,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,clean stok creatine,91.82,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creamp creatine supplement,108.64,0.0,2,1,0,0
-2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine,300.0,0.0,184,1,0,0
+2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine,300.0,0.0,183,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine 2 mg,153.08,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine 400gm,139.9,0.0,3,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine green,48.93,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine mono hydrate,600.0,0.0,188,2,0,0
-2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine monohydrate,213.5,0.0,877,3,0,0
+2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine monohydrate,135.2,0.0,788,2,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine monohydrate tablet,220.86,0.0,3,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine powder,318.75,0.0,371,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine spoon,154.44,0.0,1,1,0,0
@@ -9525,50 +9526,53 @@ dash.onData(poRender);
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,hydro creatine,151.68,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,nutrabay pure creatine monohydrate micronized (100g):,69.54,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,on creatine monohydrate 100g,119.94,0.0,2,1,0,0
-2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,wellcore creatine flavoured,600.0,0.0,924,2,0,0
-2026-11-28,2026-11,Sponsored Brands,TSL x Spunge | SB-GBIS | 29th Aug | T1,(Other),21.39,0.0,202,0,0,0
-2026-11-28,2026-11,Sponsored Display,SD | Algal Oil X Fish Oil | Own PT | HO,(none),0.0,0.0,43,0,0,0
+2026-11-28,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,wellcore creatine flavoured,600.0,0.0,915,2,0,0
+2026-11-28,2026-11,Sponsored Brands,TSL x Spunge | SB-GBIS | 29th Aug | T1,(Other),22.75,0.0,213,0,0,0
+2026-11-28,2026-11,Sponsored Brands,TSL x Spunge | SB-GBIS | 29th Aug | T1,trending products,1.21,0.0,11,1,0,0
+2026-11-28,2026-11,Sponsored Display,SD | Algal Oil X Fish Oil | Own PT | HO,(none),0.0,0.0,45,0,0,0
 2026-11-28,2026-11,Sponsored Display,SD | Creatine X Glutathione | Own PT | HO,(none),0.0,0.0,16,0,0,0
-2026-11-28,2026-11,Sponsored Display,SD | Creatine | Comp PT | HO,(none),0.0,0.0,203,0,0,0
-2026-11-28,2026-11,Sponsored Display,SD | Creatine | Views.Rmkt | HO,(none),76.22,0.0,1404,2,0,0
-2026-11-28,2026-11,Sponsored Display,SD | Fish Oil Mix | Views.Rmkt | HO,(none),313.35,0.0,3741,7,0,0
+2026-11-28,2026-11,Sponsored Display,SD | Creatine | Comp PT | HO,(none),0.0,0.0,274,0,0,0
+2026-11-28,2026-11,Sponsored Display,SD | Creatine | Views.Rmkt | HO,(none),76.22,0.0,1463,2,0,0
+2026-11-28,2026-11,Sponsored Display,SD | Fish Oil Mix | Views.Rmkt | HO,(none),338.01,0.0,3948,8,0,0
 2026-11-28,2026-11,Sponsored Display,SD | Fish Oil X Algal Oil | Own PT | HO,(none),62.17,0.0,23,1,0,0
-2026-11-28,2026-11,Sponsored Display,SD | Glutathione X Creatine | Own PT | HO,(none),0.0,0.0,32,0,0,0
-2026-11-28,2026-11,Sponsored Display,SD | Glutathione | Views.Rmkt | HO,(none),178.69,0.0,1194,4,0,0
-2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,(Other),0.0,0.0,3358,0,0,0
+2026-11-28,2026-11,Sponsored Display,SD | Glutathione X Creatine | Own PT | HO,(none),0.0,0.0,36,0,0,0
+2026-11-28,2026-11,Sponsored Display,SD | Glutathione | Views.Rmkt | HO,(none),178.69,0.0,1311,4,0,0
+2026-11-28,2026-11,Sponsored Display,TSL X Spunge | Display | 29 Aug'26 | T1,(none),0.0,0.0,0,0,0,0
+2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,(Other),0.0,0.0,3060,0,0,0
 2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0757MM647,66.11,0.0,4,1,0,0
-2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B075QHMZRQ,192.04,0.0,94,2,0,0
-2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0G2Y6VXT2,63.06,0.0,18,1,0,0
-2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,omega 3,62.3,0.0,7,1,0,0
-2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,omega 3 fish oil capsules,70.03,0.0,21,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,(Other),0.0,0.0,235,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,B0HC3V26DV,206.94,0.0,41,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,B0HC6GQJ33,88.0,0.0,26,1,0,0
+2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B075QHMZRQ,192.04,0.0,72,2,0,0
+2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0G2Y6VXT2,63.06,0.0,17,1,0,0
+2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,omega 3,62.3,0.0,6,1,0,0
+2026-11-28,2026-11,Sponsored Products,Growz | SP - fish oil - CT,omega 3 fish oil capsules,70.03,0.0,28,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,(Other),0.0,0.0,232,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,B0HC3V26DV,206.94,0.0,39,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,B0HC6GQJ33,88.0,0.0,30,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Algal Oil | BKT | Exact | HO,(Other),0.0,0.0,3,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Creatine X Glutathione | Own PT | HO,(Other),0.0,0.0,34,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Creatine | Auto | HO,(Other),0.0,0.0,1726,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Creatine X Glutathione | Own PT | HO,(Other),0.0,0.0,29,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Creatine | Auto | HO,(Other),0.0,0.0,1697,0,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Creatine | Auto | HO,ader attack,77.08,0.0,1,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Creatine | Auto | HO,immediate delivery items,101.05,0.0,5,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Creatine | Auto | HO,pre workout supplement,92.67,0.0,19,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Creatine | Auto | HO,immediate delivery items,101.05,0.0,8,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Creatine | Auto | HO,pre workout supplement,92.67,0.0,4,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Creatine | BKT | Exact | HO,(Other),0.0,0.0,2,0,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Creatine | BKT | Exact | HO,spunge creatine,7.28,646.67,2,1,1,1
-2026-11-28,2026-11,Sponsored Products,SP | Creatine | Comp PT | HO,(Other),0.0,0.0,605,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Exact | HO,(Other),0.0,0.0,102,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,(Other),0.0,0.0,591,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Creatine | Comp PT | HO,(Other),0.0,0.0,627,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Exact | HO,(Other),0.0,0.0,111,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,(Other),0.0,0.0,528,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine creapure,113.97,0.0,3,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine mono hydrate top 10,117.3,0.0,3,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine monohydrate 5g,117.15,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine monohydrate with shaker,161.21,0.0,4,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine powder blue berry flavour,92.05,0.0,2,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine powder vegetarian,124.21,0.0,1,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine thorne,138.5,0.0,2,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine thorne,138.5,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,flavored creatine,124.47,0.0,1,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,imported creatine,126.54,0.0,3,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,imported creatine,126.54,0.0,2,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,(Other),0.0,0.0,190,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3,922.23,0.0,497,2,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3 fish oil capsules,348.14,0.0,1291,2,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,(Other),0.0,0.0,59,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | Category Targeting | HO,(Other),0.0,0.0,393,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,(Other),0.0,0.0,673,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3,1004.79,0.0,552,3,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3 fish oil capsules,348.14,0.0,1202,2,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,(Other),0.0,0.0,64,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | Category Targeting | HO,(Other),0.0,0.0,306,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,(Other),0.0,0.0,647,0,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,algae oil omega 3 pure veg capsules,172.41,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,enteric coated omega 3 fish oil,179.54,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,epa dha omega 3,153.11,0.0,3,1,0,0
@@ -9576,6 +9580,7 @@ dash.onData(poRender);
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil mp,127.34,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil multivitamin,130.37,341.9,2,1,1,1
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,multivitamin and fish oil,122.14,0.0,1,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega 3 fish gelatin capsules,169.35,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega 3 fish oil capsules 2500mg,180.93,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega 3 fish oil capsules combo,181.43,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega 3 fish oil capsules vegetarian,184.59,0.0,1,1,0,0
@@ -9584,39 +9589,164 @@ dash.onData(poRender);
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega 3 triglyceride form,158.14,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,salmon fish oil,196.45,0.0,2,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,standard fish oil,364.24,0.0,4,4,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,(Other),0.0,0.0,3809,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,3 in one led bulb,35.29,0.0,11,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,(Other),0.0,0.0,4248,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,3 in one led bulb,35.29,0.0,13,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,bosch refrigerator 3 star,35.48,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,dji osmo pocket 3 accessories,33.86,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,food cycler eco 3,34.31,0.0,1,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,liposomal omega 3,53.69,0.0,1,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,nicotine patch,52.4,0.0,130,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,nicotine patch,52.4,0.0,118,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil X Alga Oil | Own PT | HO,(Other),0.0,0.0,35,0,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Fish Oil X Alga Oil | Own PT | HO,B0HC6PYFL3,49.73,0.0,3,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Glutathione X Creatine | Own PT | HO,(Other),0.0,0.0,59,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,(Other),0.0,0.0,4323,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,2 in 1 type c to 3.5mm,52.37,0.0,12,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Glutathione X Creatine | Own PT | HO,(Other),0.0,0.0,57,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,(Other),0.0,0.0,3896,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,2 in 1 type c to 3.5mm,52.37,0.0,9,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,B0HCBF72PS,50.12,0.0,1,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,lightning to type c converter,46.46,0.0,227,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,lightning to type c converter,46.46,0.0,213,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,type c rechargeable battery,45.71,0.0,1,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,type c to 3.5mm dac,55.09,0.0,14,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,type c to usb adapter,50.32,0.0,65,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,usb to type c,55.73,0.0,49,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,type c to 3.5mm dac,55.09,0.0,13,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,type c to usb adapter,50.32,0.0,59,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,usb to type c,55.73,0.0,47,1,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,vitamin e tablets,46.65,0.0,4,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Glutathione | BKT | Exact | HO,(Other),0.0,0.0,37,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Glutathione | GKT | Exact | HO,(Other),0.0,0.0,14,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Glutathione | BKT | Exact | HO,(Other),0.0,0.0,40,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Glutathione | GKT | Exact | HO,(Other),0.0,0.0,19,0,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Glutathione | GKT | Phrase | HO,(Other),0.0,0.0,19,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil Astaxanthin | GKT | Exact | HO,(Other),0.0,0.0,37,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil Astaxanthin | GKT | Exact | HO,astaxanthin,48.5,0.0,85,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,(Other),0.0,0.0,203,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,spunge fish oil,180.24,0.0,128,2,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,spunge omega 3 fish oil,59.31,0.0,11,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | Comp PT | HO,(Other),0.0,0.0,327,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | Comp PT | HO,B07SGWR6N3,99.91,0.0,87,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Exact | HO,(Other),0.0,0.0,117,0,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,(Other),0.0,0.0,298,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil Astaxanthin | GKT | Exact | HO,(Other),0.0,0.0,38,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil Astaxanthin | GKT | Exact | HO,astaxanthin,48.5,0.0,77,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,(Other),0.0,0.0,197,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,spunge fish oil,180.24,0.0,117,2,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,spunge omega 3 fish oil,59.31,0.0,10,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | Comp PT | HO,(Other),0.0,0.0,299,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | Comp PT | HO,B07SGWR6N3,99.91,0.0,89,1,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Exact | HO,(Other),0.0,0.0,129,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,(Other),0.0,0.0,306,0,0,0
 2026-11-28,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,omega 3 index test,33.94,0.0,1,1,0,0
-2026-11-28,2026-11,Sponsored Products,SP | Veg Omega Algal Oil | GKT | Phrase | HO,(Other),0.0,0.0,17,0,0,0
+2026-11-28,2026-11,Sponsored Products,SP | Veg Omega Algal Oil | GKT | Phrase | HO,(Other),0.0,0.0,15,0,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,(Other),0.0,0.0,6906,0,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,best fish tablet in the market,41.12,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,cheap tablets,94.36,0.0,3,1,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,eca plus,71.84,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,himalaya eve care tablet,71.9,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,ipad 7th gen tablet,50.73,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,online tablet buy,93.92,0.0,5,1,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,tablet 6000 price,65.58,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,tablets rs 15000,42.01,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,tadrafills tablets 20 mg,99.17,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,top 10 budget tablets in india,48.03,0.0,4,1,0,0
+2026-11-29,2026-11,Sponsored Brands,Growz | SB - Manual - 0 - Mixed - 80756,vestige flax oil capsules 90 capsule,22.71,0.0,3,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | BKT | Exact | HO,(Other),0.0,0.0,16,0,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | BKT | Exact | HO,creapure,94.15,0.0,10,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,(Other),0.0,0.0,4999,0,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,ayurvedic medicines for creatine,102.96,0.0,7,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,back best creatine gummies,139.36,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,beastlife creatine,300.0,0.0,11,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,best top rated creatine,130.31,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,big+muscle+creatine,47.51,0.0,3,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine,415.48,0.0,334,2,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine monohydrate 100g,570.6,0.0,760,3,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,creatine monohydrate 250g,54.92,0.0,127,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,leblaze creatine monohydrate / creamp,148.67,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,mb creatine 320g green apple,48.82,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,muscleblaze creamp micronised creatine monohydrate - 100g (unflavoured),156.81,0.0,3,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,myphenol creatine,150.06,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Brands,SBV | Creatine | GKT | Phrase | HO,wellcore creatine 307gm,300.0,0.0,6,1,0,0
+2026-11-29,2026-11,Sponsored Brands,TSL x Spunge | SB-GBIS | 29th Aug | T1,(Other),15.57,0.0,179,0,0,0
+2026-11-29,2026-11,Sponsored Brands,TSL x Spunge | SB-GBIS | 29th Aug | T1,safari omega,0.17,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Brands,TSL x Spunge | SB-GBIS | 29th Aug | T1,swine booster,0.15,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Brands,TSL x Spunge | SB-GBIS | 29th Aug | T1,trending products,0.71,0.0,5,1,0,0
+2026-11-29,2026-11,Sponsored Display,SD | Algal Oil X Fish Oil | Own PT | HO,(none),0.0,0.0,38,0,0,0
+2026-11-29,2026-11,Sponsored Display,SD | Creatine X Glutathione | Own PT | HO,(none),0.0,0.0,15,0,0,0
+2026-11-29,2026-11,Sponsored Display,SD | Creatine | Comp PT | HO,(none),0.0,0.0,285,0,0,0
+2026-11-29,2026-11,Sponsored Display,SD | Creatine | Views.Rmkt | HO,(none),0.0,0.0,1189,0,0,0
+2026-11-29,2026-11,Sponsored Display,SD | Fish Oil Mix | Views.Rmkt | HO,(none),295.84,0.0,2944,7,0,0
+2026-11-29,2026-11,Sponsored Display,SD | Fish Oil X Algal Oil | Own PT | HO,(none),0.0,0.0,24,0,0,0
+2026-11-29,2026-11,Sponsored Display,SD | Glutathione X Creatine | Own PT | HO,(none),0.0,0.0,30,0,0,0
+2026-11-29,2026-11,Sponsored Display,SD | Glutathione | Views.Rmkt | HO,(none),0.0,0.0,983,0,0,0
+2026-11-29,2026-11,Sponsored Display,TSL X Spunge | Display | 29 Aug'26 | T1,(none),0.0,0.0,0,0,0,0
+2026-11-29,2026-11,Sponsored Products,Growz | SP - fish oil - CT,(Other),0.0,0.0,2957,0,0,0
+2026-11-29,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B09WF1J8T4,60.33,0.0,34,1,0,0
+2026-11-29,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0DBLCKVSW,71.61,0.0,4,1,0,0
+2026-11-29,2026-11,Sponsored Products,Growz | SP - fish oil - CT,B0F4DHLH97,66.04,0.0,34,1,0,0
+2026-11-29,2026-11,Sponsored Products,Growz | SP - fish oil - CT,omega 3 fish oil capsules,72.31,0.0,58,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,(Other),0.0,0.0,200,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Algal Oil X Fish Oil | Own PT | HO,B0HC6GQJ33,144.46,0.0,25,2,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Algal Oil | BKT | Exact | HO,(Other),0.0,0.0,5,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine X Glutathione | Own PT | HO,(Other),0.0,0.0,43,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | Auto | HO,(Other),0.0,0.0,1464,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | Auto | HO,creatine monohydrate unflavoured,35.68,0.0,8,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | Auto | HO,fitmaa,86.63,0.0,3,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | Auto | HO,keratin powder,99.32,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | Auto | HO,optimum nutrition creatine,35.68,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | BKT | Exact | HO,(Other),0.0,0.0,11,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | Comp PT | HO,(Other),0.0,0.0,626,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | Comp PT | HO,B0CZP6MHFL,31.84,0.0,67,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Exact | HO,(Other),0.0,0.0,45,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Exact | HO,creatine,130.47,0.0,21,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,(Other),0.0,0.0,523,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,best creatine,137.84,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,bm creatine powder,146.75,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine and protein combo,102.89,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine creapure,244.04,0.0,16,2,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine hcl,128.85,0.0,6,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine micronized capsules,126.81,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine mono hydrate,168.54,0.0,18,2,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Creatine | GKT | Phrase | HO,creatine tablets,133.0,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,(Other),0.0,0.0,887,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,fish oil tablet,256.53,0.0,5,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3,93.36,0.0,665,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil High Strength | GKT | Exact | HO,omega 3 fish oil capsules,62.06,0.0,1027,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,(Other),0.0,0.0,93,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,omega 3 spunge,132.68,0.0,2,2,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,spunge 60,0.0,1293.34,0,0,1,2
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | BKT | Phrase | HO,spunge omega,67.37,0.0,19,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | Category Targeting | HO,(Other),0.0,0.0,394,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,(Other),0.0,0.0,804,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,dhea fish oil,123.41,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,epa dha omega 3,121.24,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil capsules with omega3 and vitamin d in plastic bottle,148.33,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil muscle blaze,125.56,0.0,6,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil omega 3,195.1,0.0,9,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fish oil omega 3 capsule with other,180.95,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,fishoil omega 3,179.01,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,gummy omega,132.13,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega 3 fish oil capsules 1000mg,161.37,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega 3 fish oil capsules for heart health,108.58,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega 3 fish oil capsules made in usa,192.65,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,omega gummy for women,93.19,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,red omega 3 fish oil capsules,166.4,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Mix ASIN | GKT | Broad | HO,salmon omega 3 fish oil capsules with vitamin d,110.08,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,(Other),0.0,0.0,4534,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,fish oil omega 3 capsule 1000mg,53.74,0.0,8,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,oneplus nord ce 3 lite 5g back cover,31.57,0.0,4,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil Omega 3 | Auto | HO,samsung flip 3 cover,27.95,0.0,8,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil X Alga Oil | Own PT | HO,(Other),0.0,0.0,134,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Fish Oil X Alga Oil | Own PT | HO,B0HC6PYFL3,275.5,0.0,22,2,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione X Creatine | Own PT | HO,B0HC736XCD,88.04,0.0,67,2,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,(Other),0.0,0.0,3232,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,c type charger cable,58.67,0.0,24,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,cell fusion c,38.93,0.0,6,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,collagen effervescent tablets,59.0,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,gluta delight tablets,58.2,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,join amazon prime,96.18,0.0,397,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | Auto | HO,vit e capsule,58.82,0.0,14,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | BKT | Exact | HO,spunge,152.96,0.0,36,2,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | GKT | Exact | HO,(Other),0.0,0.0,11,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | GKT | Exact | HO,glutathione,0.0,760.96,10,0,1,1
+2026-11-29,2026-11,Sponsored Products,SP | Glutathione | GKT | Phrase | HO,(Other),0.0,0.0,32,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil Astaxanthin | GKT | Exact | HO,(Other),0.0,0.0,131,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,(Other),0.0,0.0,143,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,spunge,12.26,0.0,2,2,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,spunge fish oil,87.33,0.0,141,2,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | BKT | Exact | HO,spunge omega 3 fish oil,86.42,0.0,22,3,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | Comp PT | HO,(Other),0.0,0.0,423,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Exact | HO,(Other),0.0,0.0,137,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,(Other),0.0,0.0,272,0,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,1000mg omega 3 fish oil capsules,51.45,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,omega 3 250 mg,66.24,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,omega 3 30 capsule,63.53,0.0,2,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,omega 3 fatty acid epa 360 dha 240,59.25,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Omega 3 Fish Oil | GKT | Phrase | HO,tata omega 3,54.84,0.0,1,1,0,0
+2026-11-29,2026-11,Sponsored Products,SP | Veg Omega Algal Oil | GKT | Phrase | HO,(Other),0.0,0.0,15,0,0,0
 </script>
 <script type="text/plain" id="csv-orders">date,asin,product,fulfilment,order_items,units,revenue,month
 2026-08-13,B0HC6GQJ33,Fish Oil + Astaxanthin,Amazon,1,1,699.0,2026-08
@@ -9857,5 +9987,8 @@ dash.onData(poRender);
 2026-11-28,B0HC3V26DV,Omega 3 Fish Oil,Amazon,1,1,359.0,2026-11
 2026-11-28,B0HC6BWFSQ,Veg Omega Algal Oil,Amazon,2,2,1678.0,2026-11
 2026-11-28,B0HC736XCD,Creatine,Amazon,3,3,2037.0,2026-11
+2026-11-29,B0HC6GQJ33,Fish Oil + Astaxanthin,Amazon,2,3,2037.0,2026-11
+2026-11-29,B0HC3WNSFC,Omega 3 Fish Oil,Amazon,1,1,559.0,2026-11
+2026-11-29,B0HC6Y2CRG,Glutathione,Merchant,1,1,799.0,2026-11
 </script>
 </body></html>
